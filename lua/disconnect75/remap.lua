@@ -70,3 +70,6 @@ vim.keymap.set("n", "<leader>x", "<cmd>!chmod +x %<CR>", { silent = true })
 
 -- primeagen ends
 
+
+vim.keymap.set("n", "<C-M-h>", "<cmd>tabm -1<CR>")
+vim.keymap.set("n", "<C-M-l>", "<cmd>tabm +1<CR>")
