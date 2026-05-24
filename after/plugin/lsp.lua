@@ -11,7 +11,7 @@ require('mason-lspconfig').setup({
         'jsonls',
         'lua_ls',
         'lemminx',
-        'ts_ls',
+        'ts_ls'
     },
     handlers = {
         lsp.default_setup,
@@ -79,8 +79,8 @@ lsp.on_attach(function(client, bufnr)
     vim.keymap.set("n", "K", function() vim.lsp.buf.hover() end, opts)
     vim.keymap.set("n", "<leader>lws", function() vim.lsp.buf.workspace_symbol() end, opts)
     vim.keymap.set("n", "<leader>lof", function() vim.lsp.buf.open_float() end, opts)
-    vim.keymap.set("n", "[d", function() vim.lsp.buf.goto_next() end, opts)
-    vim.keymap.set("n", "]d", function() vim.lsp.buf.goto_prev() end, opts)
+    vim.keymap.set("n", "[d", function() vim.diagnostic.goto_prev({ severity = { vim.diagnostic.severity.ERROR } }) end, opts)
+    vim.keymap.set("n", "]d", function() vim.diagnostic.goto_next({ severity = { vim.diagnostic.severity.ERROR } }) end, opts)
     vim.keymap.set("n", "<leader>lca", function() vim.lsp.buf.code_action() end, opts)
     vim.keymap.set("n", "<leader>lrr", function() vim.lsp.buf.references() end, opts)
     vim.keymap.set("n", "<leader>lrn", function() vim.lsp.buf.rename() end, opts)

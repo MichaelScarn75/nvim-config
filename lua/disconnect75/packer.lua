@@ -19,41 +19,48 @@ return require('packer').startup(function(use)
         'scottmckendry/cyberdream.nvim',
     })
 
-    --[[
+    use { "catppuccin/nvim", as = "catppuccin" }
+
     use ({
         'tiagovla/tokyodark.nvim',
         as = 'tokyodark',
     })
-    ]]
 
-    --[[
     use ({
         'rose-pine/neovim',
         as = 'rose-pine',
     })
-    ]]
 
-    --[[
     use({
         "craftzdog/solarized-osaka.nvim",
         lazy = false,
         priority = 1000,
         opts = function () return { transparent = true, } end,
     })
-    ]]
 
-    --[[
     use ({
         "maxmx03/solarized.nvim",
     })
-    ]]
+
+    use ({
+        "rebelot/kanagawa.nvim",
+    })
+
+    use ({
+        "ellisonleao/gruvbox.nvim",
+    })
 
     use('nvim-treesitter/nvim-treesitter', {run = ':TSUpdate'})
     use('nvim-treesitter/playground')
     use('ThePrimeagen/harpoon')
     use('mbbill/undotree')
     use('tpope/vim-fugitive')
-    use('vim-airline/vim-airline')
+    use({
+        'vim-airline/vim-airline',
+        config = function()
+            require('disconnect75.airline.themes').setup()
+        end,
+    })
     use('vim-airline/vim-airline-themes')
     use('sharkdp/fd')
     use('BurntSushi/ripgrep')
@@ -87,12 +94,18 @@ return require('packer').startup(function(use)
         }
     })
 
-    use('easymotion/vim-easymotion')
+    use {'easymotion/vim-easymotion'}
 
     use {'rmagatti/auto-session'}
 
     use {'stevearc/oil.nvim'}
 
     use { "cseickel/diagnostic-window.nvim", requires = { "MunifTanjim/nui.nvim" } }
+
+    use {'DaikyXendo/nvim-material-icon', as = 'nvim-web-devicons'}
+
+    use {'ryanoasis/vim-devicons'}
+
+    use {'tiagofumo/vim-nerdtree-syntax-highlight'}
 end)
 

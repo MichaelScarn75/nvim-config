@@ -53,7 +53,13 @@ vim.api.nvim_create_autocmd("BufRead", {
   end
 })
 
-vim.g['airline_theme'] = 'dark'
+--vim.g['airline_theme'] = 'dark'
+--vim.g['airline_theme'] = 'qwq'
+-- Pop-culture themes (custom, animated — see autoload/airline/themes/):
+--   bioshock_infinite | alien_isolation | cyberpunk | rdr2 | death_stranding
+--   doom_eternal | kill_bill | pulp_fiction | alan_wake | matrix
+vim.g['airline_theme'] = 'doom_eternal'
+vim.g['airline_powerline_fonts'] = 1
 vim.g['airline#extensions#tabline#enabled'] = 1
 vim.g['airline#extensions#tabline#left_sep'] = '|'
 vim.g['airline#extensions#tabline#left_alt_sep'] = '>'
