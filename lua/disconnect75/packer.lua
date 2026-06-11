@@ -55,12 +55,7 @@ return require('packer').startup(function(use)
     use('ThePrimeagen/harpoon')
     use('mbbill/undotree')
     use('tpope/vim-fugitive')
-    use({
-        'vim-airline/vim-airline',
-        config = function()
-            require('disconnect75.airline.themes').setup()
-        end,
-    })
+    use({'vim-airline/vim-airline'})
     use('vim-airline/vim-airline-themes')
     use('sharkdp/fd')
     use('BurntSushi/ripgrep')
